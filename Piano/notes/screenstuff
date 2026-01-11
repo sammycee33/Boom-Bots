@@ -1,0 +1,30 @@
+import ctypes
+user32 = ctypes.windll.user32
+screensize = user32.GetSystemMetrics(0), user32.GetSystemMetrics(1)
+
+print(screensize)
+
+
+Notes_List = [
+    ("A2#", 452), ("C2", 511), ("C2#", 528), ("D2", 542), ("D2#", 558), 
+    ("F2", 587), ("F2#", 601), ("G2", 616), ("G2#", 632), ("A3#", 663),
+    ("C3", 694), ("C3#", 710), ("D3", 727), ("D3#", 742), ("E3", 760),
+    ("F3", 777), ("G3", 807), ("G3#", 818), ("A#", 847), ("B", 862), 
+    ("C", 881), ("C#", 893), ("D#", 925), ("F", 962), ("G", 990),
+    ("G#", 1004), ("A5#", 1032), ("C5", 1072), ("C5#", 1085), 
+    ("D5#", 1116), ("F5", 1154), ("G5", 1181), ("G5#", 1196)
+]
+
+octaves = []
+
+for n in Notes_List:
+    octaves.append(n[0])
+
+print(octaves)
+
+
+# Write translated_notes to a file
+with open("ocatves.txt", "w") as file:
+    for note in octaves:
+        file.write("%s\n" % note)
+    print("Octaves File saved!")

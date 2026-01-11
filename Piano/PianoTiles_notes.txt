@@ -1,0 +1,13 @@
+# Region: Left-Right: x = 300-1300; y=170-230
+#   (Left, Top, Width, Height) = (300, 170, 1000, 60)
+# RGB Color: (214, 185, 150 or 153
+# HEX Code: D6B996
+# Song bpm = 200
+# Song time sig = 9/8
+
+def click(x,y):
+    win32api.SetCursorPos((x,y))
+    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTDOWN,0,0)
+    win32api.mouse_event(win32con.MOUSEEVENTF_LEFTUP,0,0)
+
+
